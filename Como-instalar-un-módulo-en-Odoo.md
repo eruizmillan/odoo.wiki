@@ -1,6 +1,6 @@
 # ¿Cómo instalar un módulo en Odoo?
 
-Accederemos por SSH o por SFTP y buscaremos la siguiente ruta: 
+Accedemos por SSH o SFTP y buscaremos la siguiente ruta: 
 
 `/usr/lib/python2.7/site-packages/odoo/addons/`
 
