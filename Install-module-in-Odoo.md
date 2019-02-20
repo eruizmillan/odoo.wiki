@@ -1,5 +1,3 @@
-# Install modules in Odoo 
-
 1.- We will access by SSH or SFTP and we will look for the next route:
 
 > /usr/lib/python2.7/site-packages/odoo/addons/
