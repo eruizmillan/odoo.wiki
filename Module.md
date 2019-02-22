@@ -1,2 +1,2 @@
 Business Intelligence
-"Metabase"
+[Mesabase](https://www.metabase.com)
