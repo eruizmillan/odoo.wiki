@@ -6,7 +6,7 @@
 
 3.- After uploading the files, we will check that the user and group permissions are correct.
 
-4.- Inside Odoo, go to the applications area and click on: "Module Update Result".
+4.- Inside Odoo, go to the applications area and click on: "**Module Update Result**".
 
 5.- After updating the list, the new module will appear in the list. In this case, the module is called: "Sale manager own clients".
 
