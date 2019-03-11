@@ -13,3 +13,5 @@
 6.- Access the module and mark: "Install".
 
 7.- From here, the configuration varies depending on the operation of the installed module.
+
+[Video guide](https://www.youtube.com/watch?v=3S56jkxKq-k)
