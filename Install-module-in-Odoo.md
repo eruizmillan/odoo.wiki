@@ -16,3 +16,18 @@
 
 [Video guide Odoo 11](https://www.youtube.com/watch?v=3S56jkxKq-k)
 [Vídeo guide Odoo 10](https://www.youtube.com/watch?v=4lqvXaLLzU4)
+
+[Other options](https://www.odoo.com/forum/help-1/question/odoo-10-0-manual-install-modules-113257)
+
+I recently did the following steps to install modules in odoo 10.0 :
+
+- copy the directory of the module in /opt/odoo/odoo10/addons
+- chown -R odoo: /opt/odoo/odoo10/addons/<module_directory>
+- chmod -R 755 /opt/odoo/odoo10/addons/<module_directory>
+- restart odoo
+
+- Activate the developer mode
+
+- Go to Settings, then do "Update Apps List"
+- Go to "Apps"
+- Empty the search bar. You should see the new module in Apps list
