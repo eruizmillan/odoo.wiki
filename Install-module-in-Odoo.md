@@ -19,6 +19,8 @@
 
 [Other options](https://www.odoo.com/forum/help-1/question/odoo-10-0-manual-install-modules-113257)
 
+***
+
 I recently did the following steps to install modules in odoo 10.0 :
 
 - copy the directory of the module in /opt/odoo/odoo10/addons
