@@ -14,4 +14,5 @@
 
 7.- From here, the configuration varies depending on the operation of the installed module.
 
-[Video guide](https://www.youtube.com/watch?v=3S56jkxKq-k)
+[Video guide Odoo 11](https://www.youtube.com/watch?v=3S56jkxKq-k)
+[Vídeo guide Odoo 10](https://www.youtube.com/watch?v=4lqvXaLLzU4)
