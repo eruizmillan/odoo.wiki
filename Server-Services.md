@@ -1,4 +1,4 @@
-**Reiniciar servicios Odoo**
+**Restart Odoo services**
 
 `service odoo restart`
 
