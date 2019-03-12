@@ -6,4 +6,8 @@
 
 ` /etc/init.d/odoo stop | start | restart`
 
+Database
+
+`service postgresql restart`
+
 [Cómo saber la versión de Python](https://linuxconfig.org/check-python-version)
