@@ -1,6 +1,6 @@
 1.- We will access by SSH or SFTP and we will look for the next route:
 
-> /usr/lib/python2.7/site-packages/odoo/addons/
+`/usr/lib/python2.7/site-packages/odoo/addons/`
 
 2.- Within this directory, copy the folder with the files of the modules (previously downloaded from the portal https://apps.odoo.com or by the developer who created the module). In both cases, it will always be a ZIP that we will have to unzip.
 
