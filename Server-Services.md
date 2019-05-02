@@ -4,8 +4,6 @@
 
 `sudo service odoo restart`
 
-` /etc/init.d/odoo stop | start | restart`
-
 Database
 
 `service postgresql restart`
