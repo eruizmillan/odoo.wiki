@@ -21,9 +21,11 @@
 
 su - odoo
 
-`Visualizar el archivo odoo.conf`
+## Visualizar el archivo odoo.conf
 
-cat odoo.conf
+`cat odoo.conf`
+
+addons_path = /mnt/extra-addons,/usr/lib/python2.7/dist-packages/odoo/addons
 
 ### Start a PostgreSQL server
 
