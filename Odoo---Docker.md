@@ -5,15 +5,15 @@
 
 [Crear contenedores en Docker](https://hub.docker.com/_/odoo/)
 
-Instalar Odoo: 
+## Instalar Odoo
 
 `docker run -p 8069:8069 --name odoo --link db:db -t odoo:10`
 
-PostgreSQL server
+## PostgreSQL server
 
 `docker run -d -e POSTGRES_USER=odoo -e POSTGRES_PASSWORD=odoo -e POSTGRES_DB=postgres --name db postgres:9.6`
 
-Entrar en el contenedor de Odoo
+## Entrar en el contenedor de Odoo
 
 `docker exec -it odoo /bin/bash`
 
