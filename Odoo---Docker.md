@@ -17,6 +17,14 @@
 
 `docker exec -it odoo /bin/bash`
 
+## Cambiar permisos de usuario dentro de un contenedor
+
+su - odoo
+
+`Visualizar el archivo odoo.conf`
+
+cat odoo.conf
+
 ### Start a PostgreSQL server
 
 `docker run -d -e POSTGRES_USER=odoo -e POSTGRES_PASSWORD=odoo -e POSTGRES_DB=postgres --name db postgres:9.6`
